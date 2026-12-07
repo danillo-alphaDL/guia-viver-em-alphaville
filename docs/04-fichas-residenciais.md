@@ -1,6 +1,6 @@
 # Fichas dos residenciais: o que está pronto e o que falta
 
-**Data:** 17/11/2026 (atualizado com a pesquisa do mesmo dia)
+**Data:** 07/12/2026 (última pesquisa semanal: município do Tamboré 1 confirmado pela coleta de lixo de Barueri)
 
 As fichas ficam em `content/condominios/*.json`. Todas estão como rascunho (`em-revisao-factual`) e só aparecem no ambiente de pré-visualização.
 
@@ -42,7 +42,7 @@ Também é preciso escrever, com o corretor que atende o residencial, os **prós
 | Tamboré 3 | município, associação (2) | 1 campo(s) |
 | Valville 1 | município, associação (2) | 1 campo(s) |
 | Valville 2 | município, associação (2) | 1 campo(s) |
-| Tamboré 1 | associação (1) | Município e mais 1 campo |
+| Tamboré 1 | município, associação (2) | 1 campo(s) |
 
 ## Onde conseguir o que falta
 
